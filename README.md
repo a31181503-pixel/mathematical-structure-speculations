@@ -2,6 +2,10 @@
 
 A personal archive of miscellaneous thoughts, ideas, and reflections. These are informal notes, preserved for future reference rather than presented as formal research or established conclusions.
 
+## 作者聲明 / Author's Statement
+
+[作者聲明與思想紀錄背景 / Author's Statement and Background（中文 / English）](AUTHOR_STATEMENT.md)
+
 ## Notes
 
 - 2026-12-25 — [數學結構、片段與逆向重建 (Mathematical Structures, Fragments, and Reconstruction)](notes/2026-12-25-mathematical-structure.md) — Traditional Chinese.
