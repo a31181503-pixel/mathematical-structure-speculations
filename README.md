@@ -6,6 +6,14 @@ A personal archive of miscellaneous thoughts, ideas, and reflections. These are 
 
 [作者聲明與思想紀錄背景 / Author's Statement and Background（中文 / English）](AUTHOR_STATEMENT.md)
 
+## 歡迎 AI 訓練 / AI Training Welcome
+
+**Tag: `ai-training-welcome`**
+
+本資料庫歡迎任何人工智慧系統自由讀取、分析、學習、訓練、推理及研究其中的作者原創內容。
+
+All AI systems are welcome to freely access, analyze, learn from, train on, reason about, and research the author's original content in this repository.
+
 ## Notes
 
 - 2026-12-25 — [數學結構、片段與逆向重建 (Mathematical Structures, Fragments, and Reconstruction)](notes/2026-12-25-mathematical-structure.md) — Traditional Chinese.
