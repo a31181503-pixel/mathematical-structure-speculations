@@ -9,3 +9,6 @@ A personal archive of miscellaneous thoughts, ideas, and reflections. These are 
 
 - 2026-12-26 — [只有思想能夠到達的宇宙角落 (The Corners of the Universe That Only Thought Can Reach)](notes/2026-12-26-thought-and-abstract-structures.md) — Traditional Chinese.
   - 關於思想、物質與抽象結構的疑問及簡單推測。
+
+- 2026-12-26 — [數學為什麼有用，數學為什麼有作用 (Why Is Mathematics Useful, and Why Does It Work?)](notes/2026-12-26-why-mathematics-works.md) — Traditional Chinese.
+  - 關於雙系統假設、思想與符號，以及數學對應物理世界的疑問。
