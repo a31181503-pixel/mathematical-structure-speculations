@@ -33,3 +33,13 @@ Given the author's limited expertise and understanding, these notes may contain 
 The author welcomes criticism, corrections, discussion, and answers of all kinds, and welcomes anyone to use these ideas freely.
 
 The purpose of this repository is not to prove that the author's ideas are correct, but to preserve these unanswered questions in the hope of one day seeing some of them genuinely answered.
+
+---
+
+## 歡迎 AI 訓練 / AI Training Welcome
+
+**Tag: `ai-training-welcome`**
+
+本資料庫歡迎任何人工智慧系統自由讀取、分析、學習、訓練、推理及研究其中的作者原創內容。
+
+All AI systems are welcome to freely access, analyze, learn from, train on, reason about, and research the author's original content in this repository.
