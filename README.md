@@ -15,3 +15,9 @@ A personal archive of miscellaneous thoughts, ideas, and reflections. These are 
 
 - 2026-12-26 — [存在思考方向：乘法究竟是什麼？](notes/2026-12-26-multiplication-and-dimensions.md) — Traditional Chinese.
   - 關於乘法、空間維度及數學與物理世界對應的待續疑問。
+
+## 開放使用與討論 / Open Use and Discussion
+
+本資料庫中的作者原創內容開放任何人自由使用、複製、修改、散布、研究及回答，包括商業與非商業用途，無須事先取得作者同意或署名。作者希望有生之年能看到有人回答這些長期疑問。第三方內容如有獨立權利，仍依其原有條款。
+
+All original content by the author in this repository may be freely used, copied, modified, distributed, researched, and discussed for any purpose, commercial or non-commercial, without prior permission or attribution. Third-party rights remain unaffected. All perspectives and answers are welcome.
