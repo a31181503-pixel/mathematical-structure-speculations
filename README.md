@@ -6,3 +6,6 @@ A personal archive of miscellaneous thoughts, ideas, and reflections. These are 
 
 - 2026-12-25 — [數學結構、片段與逆向重建 (Mathematical Structures, Fragments, and Reconstruction)](notes/2026-12-25-mathematical-structure.md) — Traditional Chinese.
   - 關於數學結構的可能猜測（Speculations on Mathematical Structures）
+
+- 2026-12-26 — [只有思想能夠到達的宇宙角落 (The Corners of the Universe That Only Thought Can Reach)](notes/2026-12-26-thought-and-abstract-structures.md) — Traditional Chinese.
+  - 關於思想、物質與抽象結構的疑問及簡單推測。
