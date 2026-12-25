@@ -12,3 +12,6 @@ A personal archive of miscellaneous thoughts, ideas, and reflections. These are 
 
 - 2026-12-26 — [數學為什麼有用，數學為什麼有作用 (Why Is Mathematics Useful, and Why Does It Work?)](notes/2026-12-26-why-mathematics-works.md) — Traditional Chinese.
   - 關於雙系統假設、思想與符號，以及數學對應物理世界的疑問。
+
+- 2026-12-26 — [存在思考方向：乘法究竟是什麼？](notes/2026-12-26-multiplication-and-dimensions.md) — Traditional Chinese.
+  - 關於乘法、空間維度及數學與物理世界對應的待續疑問。
